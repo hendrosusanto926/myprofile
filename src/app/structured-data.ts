@@ -1,0 +1,30 @@
+export const personStructuredData = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Hendro Susanto",
+  jobTitle: "Application Developer & Software Engineer",
+  description:
+    "Experienced Application Developer specializing in Banking Technology, Enterprise Systems, Backend Development, and Digital Platforms.",
+  url: "https://hendrosusanto.com",
+  sameAs: [
+    "https://linkedin.com/in/hendrosusanto",
+    "https://github.com/hendrosusanto",
+  ],
+  knowsAbout: [
+    "Java",
+    "Spring Boot",
+    "Struts2",
+    "REST API",
+    "SQL Server",
+    "Oracle",
+    "PostgreSQL",
+    "Linux",
+    "Docker",
+    "Git",
+    "Next.js",
+    "TypeScript",
+    "Internet Banking",
+    "Enterprise Systems",
+    "Backend Development",
+  ],
+};
