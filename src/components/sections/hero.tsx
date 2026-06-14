@@ -72,7 +72,7 @@ export function Hero() {
               transition={{ duration: 0.6, delay: 0.45 }}
               className="text-base text-white/40 max-w-2xl leading-relaxed"
             >
-              Experienced Application Developer with a strong background in Internet Banking, Omnichannel Services, Notification Engines, and Enterprise Software Development. Passionate about designing scalable systems, optimizing business processes, and delivering reliable technology solutions for large-scale organizations.
+              Application Developer with 4+ years of experience building internet banking platforms, omnichannel services, notification engines, and enterprise applications using Java, Spring Boot, Struts2, SQL Server, and REST APIs. Passionate about software architecture, system integration, and leveraging AI technologies to create smarter digital experiences.
             </motion.p>
 
             <motion.div

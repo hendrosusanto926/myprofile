@@ -9,9 +9,9 @@ import type {
 
 export const siteConfig = {
   name: "Hendro Susanto",
-  title: "Application Developer & Software Engineer",
+  title: "Application Developer & AI Enthusiast",
   description:
-    "Building Enterprise-Scale Banking Solutions, Omnichannel Platforms, and High-Performance Digital Experiences",
+    "Designing scalable backend systems, enterprise integrations, and digital banking solutions while exploring the future of AI-powered applications.",
   url: "https://hendrosusanto.com",
 };
 
@@ -26,96 +26,90 @@ export const navLinks: NavLink[] = [
 ];
 
 export const heroStats: StatItem[] = [
-  { value: 8, suffix: "+", label: "Years of Experience" },
-  { value: 15, suffix: "+", label: "Enterprise Projects" },
-  { value: 20, suffix: "+", label: "Technologies Mastered" },
+  { value: 4, suffix: "+", label: "Years of Experience" },
+  { value: 10, suffix: "+", label: "Enterprise Projects" },
+  { value: 15, suffix: "+", label: "Technologies Mastered" },
 ];
 
 export const aboutStats: StatItem[] = [
-  { value: 15, suffix: "+", label: "Enterprise Projects" },
-  { value: 10, suffix: "+", label: "Banking Solutions" },
-  { value: 30, suffix: "+", label: "Integrated Services" },
-  { value: 20, suffix: "+", label: "Technologies Used" },
+  { value: 4, suffix: "+", label: "Years Building Enterprise Systems" },
+  { value: 10, suffix: "+", label: "Large-Scale Projects" },
+  { value: 15, suffix: "+", label: "Technologies & Tools" },
+  { value: 8, suffix: "+", label: "Banking Solutions Delivered" },
 ];
 
 export const experiences: Experience[] = [
   {
     id: "exp-1",
     position: "Application Developer",
-    company: "Enterprise Banking Solutions",
-    period: "2022 - Present",
+    company: "Multipolar Technology Tbk.",
+    period: "Dec 2021 - Present",
     description: [
-      "Lead development of internet banking platforms serving millions of users across digital channels",
-      "Architect and implement omnichannel solutions integrating web, mobile, and API services",
-      "Design and maintain high-throughput notification engines for real-time transaction alerts",
-      "Optimize backend systems for performance, scalability, and enterprise-grade reliability",
+      "Develop and maintain secure and scalable backend services for banking and enterprise applications using Java (J2SE/J2EE).",
+      "Build internet banking systems, virtual account services, omnichannel platforms, and notification engines supporting critical business operations.",
+      "Design and implement RESTful APIs and integrate with mobile applications, core banking systems, and third-party services.",
+      "Optimize SQL Server queries and JDBC-based data access layers for high-volume enterprise environments.",
+      "Deploy and maintain Java applications on Apache Tomcat and support production issue resolution.",
+      "Implement secure managed file transfer solutions using Axway MFT SecureTransport.",
     ],
-    technologies: ["Java", "Spring Boot", "REST API", "SQL Server", "Docker", "Linux"],
+    technologies: [
+      "Java",
+      "Spring Boot",
+      "Struts2",
+      "REST API",
+      "SQL Server",
+      "Oracle",
+      "JDBC",
+      "Git",
+      "Linux",
+      "Apache Tomcat",
+      "Axway MFT",
+    ],
   },
   {
     id: "exp-2",
-    position: "Software Engineer",
-    company: "Digital Banking Platform",
-    period: "2020 - 2022",
+    position: "IT Engineer",
+    company: "PT Gemilang Satria Perkasa",
+    period: "Jul 2021 - Nov 2021",
     description: [
-      "Developed and maintained enterprise-grade internet banking applications",
-      "Built RESTful APIs for seamless integration with core banking systems",
-      "Implemented notification services handling millions of daily transactions",
-      "Collaborated with cross-functional teams to deliver omnichannel banking experiences",
+      "Supported the development and testing of defense and security technology systems.",
+      "Assisted system integration between internal applications and third-party technology devices.",
+      "Collaborated with technical and non-technical teams to ensure compliance with project requirements.",
+      "Participated in troubleshooting, testing, and deployment activities.",
     ],
-    technologies: ["Java", "Struts2", "Oracle", "REST API", "Git", "Linux"],
-  },
-  {
-    id: "exp-3",
-    position: "Backend Developer",
-    company: "Financial Technology Solutions",
-    period: "2018 - 2020",
-    description: [
-      "Designed and implemented scalable backend services for financial applications",
-      "Developed system integration solutions connecting multiple banking platforms",
-      "Created automated deployment pipelines and improved CI/CD workflows",
-      "Provided technical documentation and mentored junior developers",
+    technologies: [
+      "System Integration",
+      "Testing",
+      "Windows",
+      "Linux",
+      "Networking",
     ],
-    technologies: ["Java", "Spring Boot", "PostgreSQL", "REST API", "Docker", "Git"],
-  },
-  {
-    id: "exp-4",
-    position: "Junior Developer",
-    company: "Technology Consulting Firm",
-    period: "2016 - 2018",
-    description: [
-      "Assisted in development of enterprise web applications for banking clients",
-      "Performed system testing, debugging, and performance optimization",
-      "Participated in agile development processes and code reviews",
-      "Built foundational expertise in enterprise Java development",
-    ],
-    technologies: ["Java", "SQL Server", "Linux", "Git", "REST API"],
   },
 ];
 
 export const expertiseCategories: ExpertiseCategory[] = [
   {
     id: "backend",
-    title: "Backend",
-    skills: ["Java", "Spring Boot", "Struts2", "REST API"],
+    title: "Backend Engineering",
+    skills: ["Java", "Spring Boot", "Struts2", "REST API", "JDBC"],
     icon: "server",
   },
   {
     id: "database",
     title: "Database",
-    skills: ["SQL Server", "Oracle", "PostgreSQL"],
+    skills: ["SQL Server", "Oracle", "MySQL"],
     icon: "database",
   },
   {
-    id: "infrastructure",
-    title: "Infrastructure",
-    skills: ["Linux", "Docker", "Git"],
+    id: "integration",
+    title: "System Integration",
+    skills: ["REST API", "SOAP", "Axway MFT", "JSON", "XML"],
     icon: "cloud",
   },
   {
-    id: "frontend",
-    title: "Frontend",
-    skills: ["Next.js", "TypeScript"],
+    id: "modern-tech",
+    title: "Modern Technologies",
+    skills: ["Next.js", "TypeScript", "AI Tools", "Git"],
     icon: "code",
   },
 ];
@@ -123,80 +117,89 @@ export const expertiseCategories: ExpertiseCategory[] = [
 export const projects: Project[] = [
   {
     id: "proj-1",
-    name: "Internet Banking Platform",
+    name: "Corporate Internet Banking - Bank Sumsel Babel",
     description:
-      "Enterprise-grade internet banking system serving millions of users with secure transactions, real-time balances, and multi-channel access across web and mobile platforms.",
-    technologies: ["Java", "Spring Boot", "REST API", "SQL Server", "Docker"],
+      "Developed and maintained a secure corporate internet banking platform using Struts2, enabling business customers to perform transactions, account management, and reporting activities.",
+    technologies: ["Java", "Struts2", "SQL Server", "REST API"],
     impact:
-      "Serves 2M+ active users with 99.9% uptime and processes 500K+ daily transactions securely.",
-    demoUrl: "#",
+      "Supported corporate banking operations through secure and reliable digital banking services.",
   },
+
   {
     id: "proj-2",
-    name: "Omnichannel Services Hub",
+    name: "Corporate Internet Banking - Bank Nobu",
     description:
-      "Centralized omnichannel platform unifying banking services across internet banking, mobile apps, ATM networks, and branch systems with consistent user experience.",
-    technologies: ["Java", "Spring Boot", "Oracle", "REST API", "Linux"],
+      "Contributed to the enhancement and maintenance of Bank Nobu's corporate internet banking platform, focusing on application stability, performance, and business functionality.",
+    technologies: ["Java", "Struts2", "SQL Server", "REST API"],
     impact:
-      "Integrated 5+ banking channels, reducing operational costs by 30% and improving customer satisfaction scores by 25%.",
-    demoUrl: "#",
+      "Improved platform reliability and supported daily banking operations for corporate customers.",
   },
+
   {
     id: "proj-3",
-    name: "Notification Engine",
+    name: "OVO for Business (OFB)",
     description:
-      "Real-time notification engine processing millions of transaction alerts, promotional messages, and system notifications across SMS, email, and push channels.",
-    technologies: ["Java", "Spring Boot", "PostgreSQL", "Docker", "Linux"],
+      "Participated in the development of OVO's business platform, implementing merchant-related services, fund disbursement modules, and integrations with external partners.",
+    technologies: ["Java", "Struts2", "REST API", "SQL Server"],
     impact:
-      "Handles 10M+ notifications monthly with sub-second delivery latency and 99.99% delivery success rate.",
-    demoUrl: "#",
+      "Enabled business-focused financial services and secure partner integrations.",
   },
+
   {
     id: "proj-4",
-    name: "Enterprise System Integration",
+    name: "Omnichannel Platform - Bank Bumi Artha",
     description:
-      "Enterprise integration solution connecting core banking systems with third-party services, payment gateways, and regulatory reporting platforms.",
-    technologies: ["Java", "Spring Boot", "REST API", "SQL Server", "Docker"],
+      "Designed and developed core modules for an omnichannel service layer using Spring MVC, providing centralized services across multiple banking channels.",
+    technologies: ["Java", "Spring MVC", "REST API", "SQL Server"],
     impact:
-      "Connected 15+ enterprise systems, reduced integration time by 40%, and enabled real-time data synchronization across the organization.",
+      "Supported consistent customer experiences across internet banking, mobile banking, and back-office systems.",
+  },
+
+  {
+    id: "proj-5",
+    name: "Axway MFT SecureTransport - Bank UOB Indonesia",
+    description:
+      "Implemented and maintained secure managed file transfer solutions using Axway MFT SecureTransport for automated data exchange between banking systems and external partners.",
+    technologies: ["Axway MFT", "Linux", "Enterprise Integration"],
+    impact:
+      "Improved security, reliability, and compliance for enterprise-level file transfers.",
   },
 ];
-
 export const contactInfo: ContactInfo[] = [
   {
     type: "email",
     label: "Email",
-    value: "hendro.susanto@example.com",
+    value: "hendrosusanto926@gmail.com",
     icon: "mail",
-    href: "mailto:hendro.susanto@example.com",
+    href: "mailto:hendrosusanto926@gmail.com",
   },
   {
     type: "linkedin",
     label: "LinkedIn",
-    value: "linkedin.com/in/hendrosusanto",
+    value: "linkedin.com/in/hendro-susanto-5b70b5192/",
     icon: "linkedin",
-    href: "https://linkedin.com/in/hendrosusanto",
+    href: "https://www.linkedin.com/in/hendro-susanto-5b70b5192/",
   },
   {
     type: "github",
     label: "GitHub",
-    value: "github.com/hendrosusanto",
+    value: "github.com/hendrosusanto926",
     icon: "github",
-    href: "https://github.com/hendrosusanto",
+    href: "https://github.com/hendrosusanto926",
   },
   {
     type: "whatsapp",
     label: "WhatsApp",
-    value: "+62-xxx-xxxx-xxxx",
+    value: "+62-821-1510-5688",
     icon: "message-circle",
-    href: "https://wa.me/628xxxxxxxxxx",
+    href: "https://wa.me/6282115105688",
   },
 ];
 
 export const suggestedQuestions: string[] = [
-  "Who is Hendro Susanto?",
-  "What banking experience does he have?",
-  "What technologies does he specialize in?",
-  "What projects has he worked on?",
-  "Why is he a strong backend developer?",
+  "Tell me about Hendro Susanto",
+  "What experience does Hendro have in banking technology?",
+  "What enterprise systems has Hendro worked on?",
+  "Which technologies does Hendro specialize in?",
+  "Why would Hendro be a good fit for a backend engineering role?",
 ];

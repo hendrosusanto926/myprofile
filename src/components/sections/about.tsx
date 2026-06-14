@@ -6,12 +6,12 @@ import { AnimatedCounter } from "@/components/ui/animated-counter";
 import { aboutStats } from "@/data";
 
 const highlights = [
-  "Banking Technology",
-  "Internet Banking Systems",
-  "Omnichannel Services",
-  "Notification Engines",
-  "Enterprise Applications",
   "Backend Engineering",
+  "Banking Technology",
+  "Enterprise Integration",
+  "Digital Platforms",
+  "System Reliability & Performance",
+  "AI Innovation & Automation"
 ];
 
 export function About() {
@@ -48,9 +48,10 @@ export function About() {
                 Professional Summary
               </h3>
               <p className="text-white/60 leading-relaxed">
-                Application Developer with experience delivering enterprise-scale solutions
-                in banking and digital services environments. Skilled in backend development,
-                system integration, API development, and enterprise application architecture.
+                I am a backend-focused application developer with strong expertise in Java (J2SE/J2EE), particularly using frameworks like Struts2 and Spring Boot. My professional experience includes developing internet banking systems, omnichannel services, and backend engines such as notification services. built to handle high reliability, scalability, and performance.
+I have deep hands-on experience working with Microsoft SQL Server, JDBC, and RESTful services, ensuring seamless integration between complex systems in enterprise and financial domains. I'm also familiar with version control using Git and have experience deploying Java web applications via Apache Tomcat in both Windows and Linux environments.
+My work often involves handling business-critical data, ensuring data consistency, and implementing validations at both application and database levels. I take pride in writing clean, maintainable code and applying best practices in both development and system integration.
+As a developer, I’m always eager to learn new technologies, optimize existing systems, and deliver robust, secure solutions that align with business needs.
               </p>
             </div>
 
