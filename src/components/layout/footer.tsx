@@ -10,7 +10,7 @@ export function Footer() {
               Hendro Susanto
             </span>
             <p className="mt-1 text-sm text-white/40">
-              Application Developer & Software Engineer
+              Application Developer & AI Enthusiast
             </p>
           </div>
 
