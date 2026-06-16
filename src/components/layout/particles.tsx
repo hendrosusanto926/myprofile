@@ -39,6 +39,8 @@ export function Particles() {
       opacity: Math.random() * 0.5 + 0.1,
     });
 
+    resize();
+
     for (let i = 0; i < particleCount; i++) {
       particles.push(createParticle());
     }
@@ -77,7 +79,6 @@ export function Particles() {
       animationId = requestAnimationFrame(animate);
     };
 
-    resize();
     window.addEventListener("resize", resize);
     animate();
 

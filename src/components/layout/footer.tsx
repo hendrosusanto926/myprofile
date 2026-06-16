@@ -16,14 +16,14 @@ export function Footer() {
 
           <div className="flex items-center gap-4">
             <a
-              href="mailto:hendro.susanto@example.com"
+              href="mailto:hendrosusanto926@gmail.com"
               className="p-2 rounded-full text-white/40 hover:text-cyan-400 hover:bg-white/5 transition-all duration-300"
               aria-label="Email"
             >
               <Mail size={18} />
             </a>
               <a
-                href="https://linkedin.com/in/hendrosusanto"
+                href="https://www.linkedin.com/in/hendro-susanto-5b70b5192/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-2 rounded-full text-white/40 hover:text-cyan-400 hover:bg-white/5 transition-all duration-300"
@@ -32,7 +32,7 @@ export function Footer() {
                 <Globe size={18} />
               </a>
               <a
-                href="https://github.com/hendrosusanto"
+                href="https://github.com/hendrosusanto926"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-2 rounded-full text-white/40 hover:text-cyan-400 hover:bg-white/5 transition-all duration-300"

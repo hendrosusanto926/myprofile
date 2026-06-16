@@ -7,8 +7,8 @@ export const personStructuredData = {
     "Experienced Application Developer specializing in Banking Technology, Enterprise Systems, Backend Development, and Digital Platforms.",
   url: "https://hendrosusanto.com",
   sameAs: [
-    "https://linkedin.com/in/hendrosusanto",
-    "https://github.com/hendrosusanto",
+    "https://www.linkedin.com/in/hendro-susanto-5b70b5192/",
+    "https://github.com/hendrosusanto926",
   ],
   knowsAbout: [
     "Java",
