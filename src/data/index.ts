@@ -13,6 +13,7 @@ export const siteConfig = {
   description:
     "Designing scalable backend systems, enterprise integrations, and digital banking solutions while exploring the future of AI-powered applications.",
   url: "https://hendrosusanto.com",
+  location: "Tangerang, Banten, Indonesia",
 };
 
 export const navLinks: NavLink[] = [
@@ -26,16 +27,91 @@ export const navLinks: NavLink[] = [
 ];
 
 export const heroStats: StatItem[] = [
-  { value: 4, suffix: "+", label: "Years of Experience" },
+  { value: 5, suffix: "+", label: "Years of Experience" },
   { value: 10, suffix: "+", label: "Enterprise Projects" },
   { value: 15, suffix: "+", label: "Technologies Mastered" },
 ];
 
 export const aboutStats: StatItem[] = [
-  { value: 4, suffix: "+", label: "Years Building Enterprise Systems" },
+  { value: 5, suffix: "+", label: "Years Building Enterprise Systems" },
   { value: 10, suffix: "+", label: "Large-Scale Projects" },
   { value: 15, suffix: "+", label: "Technologies & Tools" },
   { value: 8, suffix: "+", label: "Banking Solutions Delivered" },
+];
+
+export const education = [
+  {
+    id: "edu-1",
+    school: "Telkom University",
+    degree: "Bachelor of Computer Science - Informatics",
+    period: "2016 - 2020",
+    note: "GPA 3.59 / 4.00",
+  },
+  {
+    id: "edu-2",
+    school: "SMA N 1 Kalianda",
+    degree: "Senior High School",
+    period: "2013 - 2016",
+  },
+];
+
+export const resumeSkillGroups = [
+  {
+    id: "skills-languages",
+    title: "Programming Languages",
+    skills: ["Java (J2SE, J2EE)", "JavaScript", "SQL"],
+  },
+  {
+    id: "skills-frameworks",
+    title: "Web Frameworks & Libraries",
+    skills: ["Spring MVC", "Spring Boot", "Struts2", "ReactJS", "JSP/Servlet"],
+  },
+  {
+    id: "skills-backend",
+    title: "Backend & API Development",
+    skills: ["RESTful APIs", "JDBC", "JSON", "XML", "Notification Engine"],
+  },
+  {
+    id: "skills-frontend",
+    title: "Frontend Development",
+    skills: ["HTML", "CSS", "JavaScript", "ReactJS", "Bootstrap"],
+  },
+  {
+    id: "skills-database",
+    title: "Database Technologies",
+    skills: ["SQL Server", "Oracle", "MySQL"],
+  },
+  {
+    id: "skills-integration",
+    title: "Integration & Middleware",
+    skills: ["Axway MFT (SecureTransport)", "Web Services (REST/SOAP)"],
+  },
+  {
+    id: "skills-tools",
+    title: "Tools & Platforms",
+    skills: ["Git", "GitHub", "Bitbucket", "Apache Tomcat", "Postman", "Maven"],
+  },
+  {
+    id: "skills-os",
+    title: "Operating Systems",
+    skills: ["Windows", "Linux (basic terminal operations)"],
+  },
+];
+
+export const certifications = [
+  "Oracle MySQL Implementation Certified Associate | 2025",
+  "Oracle Certified Professional - MySQL 8.0 Database Developer | 2025",
+];
+
+export const trainings = [
+  "AI Productivity and AI API Integration for Developers - Maju Bareng AI (Hacktiv8) | 2026",
+  "HashiCorp Vault for the Absolute Beginner (with Labs) | 2025",
+  "HashiCorp Certified: Vault Operations Professional | 2025",
+  "Axway MFT SecureTransport - Administrator Basics | 2025",
+  "Axway MFT SecureTransport - Flow Engineer Basics | 2025",
+  "Axway MFT SecureTransport - APIs | 2025",
+  "Database MySQL: Pemula sampai Mahir - Udemy | 2023",
+  "The Complete Java Development Bootcamp - Udemy | 2022",
 ];
 
 export const experiences: Experience[] = [
@@ -45,12 +121,12 @@ export const experiences: Experience[] = [
     company: "Multipolar Technology Tbk.",
     period: "Dec 2021 - Present",
     description: [
-      "Develop and maintain secure and scalable backend services for banking and enterprise applications using Java (J2SE/J2EE).",
-      "Build internet banking systems, virtual account services, omnichannel platforms, and notification engines supporting critical business operations.",
-      "Design and implement RESTful APIs and integrate with mobile applications, core banking systems, and third-party services.",
-      "Optimize SQL Server queries and JDBC-based data access layers for high-volume enterprise environments.",
-      "Deploy and maintain Java applications on Apache Tomcat and support production issue resolution.",
-      "Implement secure managed file transfer solutions using Axway MFT SecureTransport.",
+      "Designed and developed secure and scalable backend services using Java (J2SE/J2EE) for various banking and enterprise applications, including internet banking systems, virtual account services, and omnichannel service layers. These systems supported critical operations such as fund transfers, user authentication, notification dispatching, and reporting.",
+      "Collaborated closely with business analysts, testers, and operations teams to gather requirements, clarify use cases, and ensure the application design aligned with business rules and compliance needs.",
+      "Optimized SQL Server queries and JDBC-based data access logic for high-volume environments, ensuring data accuracy and system performance under concurrent load.",
+      "Created RESTful APIs and integrated with external systems (e.g., mobile apps, core banking systems, and notification engines) to enable seamless data exchange and real-time updates.",
+      "Participated in end-to-end project delivery, including code versioning with Git, packaging and deploying Java applications to Apache Tomcat servers, and supporting post-deployment issue resolution.",
+      "Worked with Axway MFT SecureTransport to implement secure, automated file transfers between internal systems and external partners. Configured flows, maintained file routing logic, and ensured compliance with enterprise-level security and audit requirements.",
     ],
     technologies: [
       "Java",
@@ -72,10 +148,9 @@ export const experiences: Experience[] = [
     company: "PT Gemilang Satria Perkasa",
     period: "Jul 2021 - Nov 2021",
     description: [
-      "Supported the development and testing of defense and security technology systems.",
-      "Assisted system integration between internal applications and third-party technology devices.",
-      "Collaborated with technical and non-technical teams to ensure compliance with project requirements.",
-      "Participated in troubleshooting, testing, and deployment activities.",
+      "Support the development and testing of defense and security technology systems.",
+      "Ensure seamless integration between internal systems and third-party technology devices.",
+      "Collaborate with both technical and non-technical teams to ensure solutions comply with national security standards.",
     ],
     technologies: [
       "System Integration",
@@ -89,80 +164,123 @@ export const experiences: Experience[] = [
 
 export const expertiseCategories: ExpertiseCategory[] = [
   {
-    id: "backend",
+    id: "backend-engineering",
     title: "Backend Engineering",
-    skills: ["Java", "Spring Boot", "Struts2", "REST API", "JDBC"],
+    skills: [
+      "Java (J2SE/J2EE)",
+      "Spring Framework",
+      "Spring MVC",
+      "Spring Boot",
+      "Struts2",
+      "JSP/Servlet",
+    ],
     icon: "server",
   },
   {
-    id: "database",
-    title: "Database",
-    skills: ["SQL Server", "Oracle", "MySQL"],
+    id: "database-data-management",
+    title: "Database & Data Management",
+    skills: [
+      "MySQL",
+      "MariaDB",
+      "Microsoft SQL Server",
+      "Oracle Database",
+      "PostgreSQL",
+      "SQL Query Optimization",
+    ],
     icon: "database",
   },
   {
-    id: "integration",
-    title: "System Integration",
-    skills: ["REST API", "SOAP", "Axway MFT", "JSON", "XML"],
+    id: "middleware-enterprise-integration",
+    title: "Middleware & Enterprise Integration",
+    skills: [
+      "RESTful APIs",
+      "SOAP/REST Web Services",
+      "Axway SecureTransport (MFT)",
+      "Managed File Transfer",
+      "SFTP",
+      "FTP",
+      "JSON",
+      "XML",
+      "System Integration",
+    ],
     icon: "cloud",
   },
   {
-    id: "modern-tech",
-    title: "Modern Technologies",
-    skills: ["Next.js", "TypeScript", "AI Tools", "Git"],
-    icon: "code",
+    id: "security-devops-infrastructure",
+    title: "Security & Infrastructure",
+    skills: [
+      "IBM HashiCorp Vault",
+      "Secrets Management",
+      "PKI",
+      "SSL/TLS",
+      "Docker",
+      "Kubernetes",
+      "Apache Tomcat",
+      "Linux (RHEL/Rocky Linux)",
+    ],
+    icon: "shield",
   },
 ];
 
 export const projects: Project[] = [
   {
     id: "proj-1",
-    name: "Corporate Internet Banking - Bank Sumsel Babel",
+    name: "Omnichannel Platform - Bank Bumi Arta",
     description:
-      "Developed and maintained a secure corporate internet banking platform using Struts2, enabling business customers to perform transactions, account management, and reporting activities.",
-    technologies: ["Java", "Struts2", "SQL Server", "REST API"],
+      "Designed and implemented core modules for an Omnichannel service layer using Spring MVC, enabling consistent and centralized services across multiple banking channels (mobile, internet banking, and backoffice).",
+    technologies: ["Java", "Spring MVC", "REST API", "SQL Server"],
     impact:
-      "Supported corporate banking operations through secure and reliable digital banking services.",
+      "Enabled consistent and centralized banking services across multiple channels.",
   },
 
   {
     id: "proj-2",
-    name: "Corporate Internet Banking - Bank Nobu",
+    name: "Axway MFT - Bank UOB Indonesia",
     description:
-      "Contributed to the enhancement and maintenance of Bank Nobu's corporate internet banking platform, focusing on application stability, performance, and business functionality.",
-    technologies: ["Java", "Struts2", "SQL Server", "REST API"],
+      "Managed secure and automated Managed File Transfers using Axway MFT SecureTransport, facilitating data exchange with internal banking systems and external institutions, while maintaining compliance with enterprise security standards.",
+    technologies: ["Axway MFT", "Linux", "Enterprise Integration"],
     impact:
-      "Improved platform reliability and supported daily banking operations for corporate customers.",
+      "Improved security, reliability, and compliance for enterprise file transfers.",
   },
 
   {
     id: "proj-3",
-    name: "OVO for Business (OFB)",
+    name: "Axway MFT - Indo Tambangraya Megah (ITM)",
     description:
-      "Participated in the development of OVO's business platform, implementing merchant-related services, fund disbursement modules, and integrations with external partners.",
-    technologies: ["Java", "Struts2", "REST API", "SQL Server"],
+      "Implemented secure and automated Managed File Transfer (MFT) solutions using Axway SecureTransport, enabling reliable file exchange and integration between internal systems and external business partners while supporting secure, automated, and efficient data transfer processes.",
+    technologies: ["Axway MFT", "Linux", "Enterprise Integration"],
     impact:
-      "Enabled business-focused financial services and secure partner integrations.",
+      "Enabled reliable and secure automated file exchange between internal and external systems.",
   },
 
   {
     id: "proj-4",
-    name: "Omnichannel Platform - Bank Bumi Artha",
+    name: "Corporate Internet Banking - Bank Sumsel Babel",
     description:
-      "Designed and developed core modules for an omnichannel service layer using Spring MVC, providing centralized services across multiple banking channels.",
-    technologies: ["Java", "Spring MVC", "REST API", "SQL Server"],
+      "Developed and maintained a secure corporate internet banking platform using Struts, supporting business customers with transaction capabilities, account management, and reporting features.",
+    technologies: ["Java", "Struts", "SQL Server", "REST API"],
     impact:
-      "Supported consistent customer experiences across internet banking, mobile banking, and back-office systems.",
+      "Supported corporate customers with secure digital banking transactions and reporting.",
   },
 
   {
     id: "proj-5",
-    name: "Axway MFT SecureTransport - Bank UOB Indonesia",
+    name: "Corporate Internet Banking - Bank Nobu",
     description:
-      "Implemented and maintained secure managed file transfer solutions using Axway MFT SecureTransport for automated data exchange between banking systems and external partners.",
-    technologies: ["Axway MFT", "Linux", "Enterprise Integration"],
+      "Contributed to the enhancement and stability of Bank Nobu's corporate internet banking system built on the Struts framework, ensuring seamless and reliable banking operations for corporate clients.",
+    technologies: ["Java", "Struts", "SQL Server", "REST API"],
     impact:
-      "Improved security, reliability, and compliance for enterprise-level file transfers.",
+      "Improved stability and reliability for corporate internet banking users.",
+  },
+
+  {
+    id: "proj-6",
+    name: "OVO for Business (OFB)",
+    description:
+      "Involved in the development of OVO's B2B platform using Struts, handling key modules such as merchant services, fund disbursement, and secure integration with external partners.",
+    technologies: ["Java", "Struts", "REST API", "SQL Server"],
+    impact:
+      "Enabled merchant services, fund disbursement, and secure partner integrations for business users.",
   },
 ];
 export const contactInfo: ContactInfo[] = [

@@ -41,18 +41,39 @@ export function About() {
             initial={{ opacity: 0, x: -30 }}
             animate={isInView ? { opacity: 1, x: 0 } : {}}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="space-y-6"
+            className="p-8 rounded-2xl bg-white/[0.03] backdrop-blur-sm border border-white/10"
           >
-            <div className="p-8 rounded-2xl bg-white/[0.03] backdrop-blur-sm border border-white/10">
-              <h3 className="text-xl font-semibold text-white mb-4">
-                Professional Summary
+            <h3 className="text-xl font-semibold text-white mb-4">
+              Professional Summary
               </h3>
               <p className="text-white/60 leading-relaxed">
-                I am a backend-focused application developer with strong expertise in Java (J2SE/J2EE), particularly using frameworks like Struts2 and Spring Boot. My professional experience includes developing internet banking systems, omnichannel services, and backend engines such as notification services. built to handle high reliability, scalability, and performance.
-I have deep hands-on experience working with Microsoft SQL Server, JDBC, and RESTful services, ensuring seamless integration between complex systems in enterprise and financial domains. I'm also familiar with version control using Git and have experience deploying Java web applications via Apache Tomcat in both Windows and Linux environments.
-My work often involves handling business-critical data, ensuring data consistency, and implementing validations at both application and database levels. I take pride in writing clean, maintainable code and applying best practices in both development and system integration.
-As a developer, I’m always eager to learn new technologies, optimize existing systems, and deliver robust, secure solutions that align with business needs.
+                Application Developer with 5 years of experience in enterprise application development, banking systems, and system integration. Experienced in developing and maintaining business applications using Java (J2SE/J2EE), Spring Framework, Spring MVC, Struts2, JSP/Servlet, and RESTful APIs.
+                Worked on various enterprise and banking solutions, including Internet Banking, Omnichannel platforms, payment services, and Managed File Transfer (MFT). Skilled in application development, database integration, system implementation, deployment, and production troubleshooting across Windows and Linux environments.
+                Also experienced in exploring modern technologies such as HashiCorp Vault, secrets management, PKI, Docker, and Kubernetes, with a strong interest in continuous learning, automation, and building reliable enterprise solutions.
               </p>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, x: 30 }}
+            animate={isInView ? { opacity: 1, x: 0 } : {}}
+            transition={{ duration: 0.6, delay: 0.3 }}
+            className="space-y-6"
+          >
+            <div className="grid grid-cols-2 gap-4">
+              {aboutStats.map((stat, index) => (
+                <motion.div
+                  key={stat.label}
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={isInView ? { opacity: 1, y: 0 } : {}}
+                  transition={{ duration: 0.5, delay: 0.3 + index * 0.1 }}
+                  className="p-6 rounded-2xl bg-white/[0.03] backdrop-blur-sm border border-white/10 hover:border-cyan-500/30 transition-all duration-300 group"
+                >
+                  <div className="text-3xl sm:text-4xl font-bold bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
+                    <AnimatedCounter value={stat.value} suffix={stat.suffix} />
+                  </div>
+                  <div className="mt-2 text-sm text-white/40">{stat.label}</div>
+                </motion.div>
+              ))}
             </div>
 
             <div className="p-8 rounded-2xl bg-white/[0.03] backdrop-blur-sm border border-white/10">
@@ -71,28 +92,6 @@ As a developer, I’m always eager to learn new technologies, optimize existing 
                 ))}
               </div>
             </div>
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0, x: 30 }}
-            animate={isInView ? { opacity: 1, x: 0 } : {}}
-            transition={{ duration: 0.6, delay: 0.3 }}
-            className="grid grid-cols-2 gap-4"
-          >
-            {aboutStats.map((stat, index) => (
-              <motion.div
-                key={stat.label}
-                initial={{ opacity: 0, y: 20 }}
-                animate={isInView ? { opacity: 1, y: 0 } : {}}
-                transition={{ duration: 0.5, delay: 0.3 + index * 0.1 }}
-                className="p-6 rounded-2xl bg-white/[0.03] backdrop-blur-sm border border-white/10 hover:border-cyan-500/30 transition-all duration-300 group"
-              >
-                <div className="text-3xl sm:text-4xl font-bold bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
-                  <AnimatedCounter value={stat.value} suffix={stat.suffix} />
-                </div>
-                <div className="mt-2 text-sm text-white/40">{stat.label}</div>
-              </motion.div>
-            ))}
           </motion.div>
         </div>
       </div>

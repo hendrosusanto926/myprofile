@@ -2,12 +2,13 @@
 
 import { useRef, useState } from "react";
 import { motion, useInView } from "framer-motion";
-import { Mail, Globe, GitBranch, MessageCircle, Check, Copy } from "lucide-react";
+import { Mail, GitBranch, MessageCircle, Check, Copy } from "lucide-react";
 import { contactInfo } from "@/data";
+import { LinkedInIcon } from "@/components/ui/linkedin-icon";
 
 const iconMap: Record<string, React.ElementType> = {
   mail: Mail,
-  linkedin: Globe,
+  linkedin: LinkedInIcon,
   github: GitBranch,
   "message-circle": MessageCircle,
 };
@@ -98,7 +99,7 @@ export function Contact() {
                       className="p-2 rounded-lg text-white/40 hover:text-cyan-400 hover:bg-white/5 transition-all"
                       aria-label={`Open ${info.label}`}
                     >
-                      <Mail size={14} />
+                      <Icon size={14} />
                     </a>
                   </div>
                 </div>

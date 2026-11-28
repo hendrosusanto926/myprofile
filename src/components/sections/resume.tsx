@@ -2,15 +2,14 @@
 
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
-import { Download, FileText, Briefcase, Code, Award } from "lucide-react";
+import { Download, FileText, Briefcase, Code, Award, GraduationCap } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { experiences } from "@/data";
+import { Badge } from "@/components/ui/badge";
+import { education, resumeSkillGroups, experiences } from "@/data";
 
 export function Resume() {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
-
-  const allSkills = [...new Set(experiences.flatMap((exp) => exp.technologies))];
 
   return (
     <section id="resume" ref={ref} className="relative py-24 sm:py-32">
@@ -46,7 +45,7 @@ export function Resume() {
                 <p className="text-sm text-white/40">PDF format - Updated 2026</p>
               </div>
               <Button asChild>
-                <a href="/resume.pdf" download>
+                <a href="/CV_Hendro_Susanto.pdf" download>
                   <Download size={16} />
                   Download
                 </a>
@@ -71,19 +70,56 @@ export function Resume() {
 
               <div>
                 <div className="flex items-center gap-2 mb-4">
-                  <Code className="w-4 h-4 text-cyan-400" />
+                  <GraduationCap className="w-4 h-4 text-cyan-400" />
                   <h4 className="text-sm font-semibold text-white uppercase tracking-wider">
-                    Key Skills
+                    Education
                   </h4>
                 </div>
-                <div className="flex flex-wrap gap-2">
-                  {allSkills.map((skill) => (
-                    <span
-                      key={skill}
-                      className="px-3 py-1.5 rounded-lg text-sm bg-cyan-500/10 text-cyan-400 border border-cyan-500/20"
+                <div className="space-y-4">
+                  {education.map((item) => (
+                    <div
+                      key={item.id}
+                      className="p-4 rounded-xl bg-white/[0.02] border border-white/10"
                     >
-                      {skill}
-                    </span>
+                      <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
+                        <div>
+                          <p className="text-sm font-semibold text-white">{item.school}</p>
+                          <p className="text-sm text-white/50 mt-1">{item.degree}</p>
+                        </div>
+                        <span className="text-xs text-white/40 bg-white/5 px-3 py-1 rounded-full border border-white/10 w-fit">
+                          {item.period}
+                        </span>
+                      </div>
+                      {item.note && (
+                        <p className="mt-3 text-sm text-cyan-400/80">{item.note}</p>
+                      )}
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              <div>
+                <div className="flex items-center gap-2 mb-4">
+                  <Code className="w-4 h-4 text-cyan-400" />
+                  <h4 className="text-sm font-semibold text-white uppercase tracking-wider">
+                    Core Skills
+                  </h4>
+                </div>
+                <div className="grid gap-4 sm:grid-cols-2">
+                  {resumeSkillGroups.map((group) => (
+                    <div
+                      key={group.id}
+                      className="p-4 rounded-xl bg-white/[0.02] border border-white/10"
+                    >
+                      <p className="text-sm font-semibold text-white mb-3">{group.title}</p>
+                      <div className="flex flex-wrap gap-2">
+                        {group.skills.map((skill) => (
+                          <Badge key={skill} variant="cyan">
+                            {skill}
+                          </Badge>
+                        ))}
+                      </div>
+                    </div>
                   ))}
                 </div>
               </div>
@@ -116,7 +152,7 @@ export function Resume() {
 
           <div className="mt-6 text-center">
             <Button size="lg" asChild>
-              <a href="/resume.pdf" download>
+              <a href="/CV_Hendro_Susanto.pdf" download>
                 <Download size={18} />
                 Download Full Resume (PDF)
               </a>

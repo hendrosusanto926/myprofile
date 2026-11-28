@@ -2,7 +2,7 @@
 
 import { useState, useRef, useEffect, useCallback } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { MessageCircle, X, Send, Bot, User, Trash2, Sparkles } from "lucide-react";
+import { X, Send, Bot, User, Trash2, Sparkles } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { suggestedQuestions } from "@/data";
 import type { ChatMessage } from "@/types";
@@ -21,22 +21,20 @@ function Loader() {
 
 export function AIAssistant() {
   const [isOpen, setIsOpen] = useState(false);
-  const [messages, setMessages] = useState<ChatMessage[]>([]);
+  const [messages, setMessages] = useState<ChatMessage[]>(() => {
+    if (typeof window === "undefined") return [];
+
+    try {
+      const saved = localStorage.getItem(CHAT_STORAGE_KEY);
+      return saved ? JSON.parse(saved) : [];
+    } catch {
+      return [];
+    }
+  });
   const [input, setInput] = useState("");
   const [isLoading, setIsLoading] = useState(false);
   const messagesEndRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
-
-  useEffect(() => {
-    try {
-      const saved = localStorage.getItem(CHAT_STORAGE_KEY);
-      if (saved) {
-        setMessages(JSON.parse(saved));
-      }
-    } catch {
-      // ignore
-    }
-  }, []);
 
   useEffect(() => {
     try {

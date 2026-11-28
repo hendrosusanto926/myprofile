@@ -1,4 +1,5 @@
-import { GitBranch, Globe, Mail } from "lucide-react";
+import { GitBranch, Mail } from "lucide-react";
+import { LinkedInIcon } from "@/components/ui/linkedin-icon";
 
 export function Footer() {
   return (
@@ -29,7 +30,7 @@ export function Footer() {
                 className="p-2 rounded-full text-white/40 hover:text-cyan-400 hover:bg-white/5 transition-all duration-300"
                 aria-label="LinkedIn"
               >
-                <Globe size={18} />
+                <LinkedInIcon size={18} />
               </a>
               <a
                 href="https://github.com/hendrosusanto926"

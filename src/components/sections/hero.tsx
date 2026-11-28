@@ -72,7 +72,8 @@ export function Hero() {
               transition={{ duration: 0.6, delay: 0.45 }}
               className="text-base text-white/40 max-w-2xl leading-relaxed"
             >
-              Application Developer with 4+ years of experience building internet banking platforms, omnichannel services, notification engines, and enterprise applications using Java, Spring Boot, Struts2, SQL Server, and REST APIs. Passionate about software architecture, system integration, and leveraging AI technologies to create smarter digital experiences.
+              Application Developer with 5 years of experience in enterprise application development, banking systems, and system integration. Strong expertise in Java (J2SE/J2EE), Spring Framework, Spring MVC, Struts2, JSP/Servlet, and RESTful API development, with hands-on experience in developing and maintaining business-critical applications across banking, financial services, and enterprise environments.
+Experienced in internet banking, omnichannel platforms, payment systems, database management, and enterprise middleware integration. Skilled in application development, Axway SecureTransport MFT implementation and maintenance, application deployment, and production troubleshooting. Also experienced in exploring modern security and infrastructure technologies, including HashiCorp Vault, Docker, Kubernetes, secrets management, and PKI/certificate lifecycle management.
             </motion.p>
 
             <motion.div
@@ -82,7 +83,7 @@ export function Hero() {
               className="flex flex-wrap gap-4"
             >
               <Button size="lg" asChild>
-                <a href="/resume.pdf" download>
+                <a href="/CV_Hendro_Susanto.pdf" download>
                   <Download size={18} />
                   Download Resume
                 </a>
