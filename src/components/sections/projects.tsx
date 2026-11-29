@@ -38,7 +38,20 @@ export function Projects() {
               className="group relative"
             >
               <div className="absolute -inset-0.5 rounded-2xl bg-gradient-to-r from-cyan-500 to-blue-500 opacity-0 group-hover:opacity-20 blur transition duration-500" />
-              <div className="relative p-6 sm:p-8 rounded-2xl bg-white/[0.03] backdrop-blur-sm border border-white/10 hover:border-cyan-500/30 transition-all duration-500">
+              {project.externalUrl && (
+                <a
+                  href={project.externalUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Open ${project.name}`}
+                  className="absolute inset-0 z-10 rounded-2xl"
+                />
+              )}
+              <div
+                className={`relative p-6 sm:p-8 rounded-2xl bg-white/[0.03] backdrop-blur-sm border border-white/10 hover:border-cyan-500/30 transition-all duration-500 ${
+                  project.externalUrl ? "cursor-pointer" : ""
+                }`}
+              >
                 <div className="flex items-start justify-between mb-4">
                   <h3 className="text-xl font-semibold text-white group-hover:text-cyan-400 transition-colors">
                     {project.name}

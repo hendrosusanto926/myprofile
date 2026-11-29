@@ -2,9 +2,10 @@
 
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
-import { Server, Database, Cloud, Code2, Award, GraduationCap } from "lucide-react";
+import { Server, Database, Cloud, Code2, Award, GraduationCap, ExternalLink } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { expertiseCategories, certifications, trainings } from "@/data";
+import type { CredentialItem } from "@/types";
 
 const iconMap: Record<string, React.ElementType> = {
   server: Server,
@@ -12,6 +13,38 @@ const iconMap: Record<string, React.ElementType> = {
   cloud: Cloud,
   code: Code2,
 };
+
+function CredentialRow({ item }: { item: CredentialItem }) {
+  const content = (
+    <>
+      <div className="flex gap-3 min-w-0">
+        <span className="mt-1.5 h-2 w-2 rounded-full bg-cyan-400 flex-shrink-0" />
+        <p className="text-sm text-white/70 leading-relaxed transition-colors group-hover:text-white">
+          {item.title}
+        </p>
+      </div>
+      <div className="flex items-center gap-2 shrink-0">
+        {item.url && <ExternalLink size={14} className="text-white/35 group-hover:text-cyan-400" />}
+        <Badge variant="cyan" className="shrink-0">
+          {item.year}
+        </Badge>
+      </div>
+    </>
+  );
+
+  const className =
+    "group flex items-start justify-between gap-4 rounded-xl bg-black/20 border border-white/10 px-4 py-3 transition-all hover:border-cyan-500/30 hover:bg-white/5";
+
+  if (item.url) {
+    return (
+      <a href={item.url} target="_blank" rel="noopener noreferrer" className={className} aria-label={`Open ${item.title}`}>
+        {content}
+      </a>
+    );
+  }
+
+  return <div className={className}>{content}</div>;
+}
 
 export function Expertise() {
   const ref = useRef(null);
@@ -109,24 +142,9 @@ export function Expertise() {
                   </div>
 
                   <div className="space-y-3">
-                    {certifications.map((item) => {
-                      const [label, year] = item.split(" |").map((part) => part.trim());
-
-                      return (
-                        <div
-                          key={item}
-                          className="flex items-start justify-between gap-4 rounded-xl bg-black/20 border border-white/10 px-4 py-3"
-                        >
-                          <div className="flex gap-3 min-w-0">
-                            <span className="mt-1.5 h-2 w-2 rounded-full bg-cyan-400 flex-shrink-0" />
-                            <p className="text-sm text-white/70 leading-relaxed">{label}</p>
-                          </div>
-                          <Badge variant="cyan" className="shrink-0">
-                            {year}
-                          </Badge>
-                        </div>
-                      );
-                    })}
+                    {certifications.map((item) => (
+                      <CredentialRow key={item.title} item={item} />
+                    ))}
                   </div>
                 </div>
 
@@ -142,24 +160,9 @@ export function Expertise() {
                   </div>
 
                   <div className="space-y-3">
-                    {trainings.map((item) => {
-                      const [label, year] = item.split(" |").map((part) => part.trim());
-
-                      return (
-                        <div
-                          key={item}
-                          className="flex items-start justify-between gap-4 rounded-xl bg-black/20 border border-white/10 px-4 py-3"
-                        >
-                          <div className="flex gap-3 min-w-0">
-                            <span className="mt-1.5 h-2 w-2 rounded-full bg-cyan-400 flex-shrink-0" />
-                            <p className="text-sm text-white/70 leading-relaxed">{label}</p>
-                          </div>
-                          <Badge variant="cyan" className="shrink-0">
-                            {year}
-                          </Badge>
-                        </div>
-                      );
-                    })}
+                    {trainings.map((item) => (
+                      <CredentialRow key={item.title} item={item} />
+                    ))}
                   </div>
                 </div>
               </div>

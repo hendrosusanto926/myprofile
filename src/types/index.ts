@@ -26,8 +26,15 @@ export interface Project {
   technologies: string[];
   impact: string;
   image?: string;
+  externalUrl?: string;
   demoUrl?: string;
   repoUrl?: string;
+}
+
+export interface CredentialItem {
+  title: string;
+  year: string;
+  url?: string;
 }
 
 export interface ContactInfo {

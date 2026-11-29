@@ -5,6 +5,7 @@ import type {
   Project,
   ContactInfo,
   StatItem,
+  CredentialItem,
 } from "@/types";
 
 export const siteConfig = {
@@ -98,20 +99,53 @@ export const resumeSkillGroups = [
   },
 ];
 
-export const certifications = [
-  "Oracle MySQL Implementation Certified Associate | 2025",
-  "Oracle Certified Professional - MySQL 8.0 Database Developer | 2025",
+export const certifications: CredentialItem[] = [
+  {
+    title: "Oracle MySQL Implementation Certified Associate",
+    year: "2025",
+    url: "https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=B403FFBB2C3E0841A1DD2B5B9033666C25D9BDE19DEB81CB311D0C6A0AE23E0E",
+  },
+  {
+    title: "Oracle Certified Professional - MySQL 8.0 Database Developer",
+    year: "2025",
+    url: "https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=C095EACF7F146061B79B4E5079AB1F4F6C94CD5FF8BD7A88FFDB8C2AA76BF590",
+  },
 ];
 
-export const trainings = [
-  "AI Productivity and AI API Integration for Developers - Maju Bareng AI (Hacktiv8) | 2026",
-  "HashiCorp Vault for the Absolute Beginner (with Labs) | 2025",
-  "HashiCorp Certified: Vault Operations Professional | 2025",
-  "Axway MFT SecureTransport - Administrator Basics | 2025",
-  "Axway MFT SecureTransport - Flow Engineer Basics | 2025",
-  "Axway MFT SecureTransport - APIs | 2025",
-  "Database MySQL: Pemula sampai Mahir - Udemy | 2023",
-  "The Complete Java Development Bootcamp - Udemy | 2022",
+export const trainings: CredentialItem[] = [
+  {
+    title: "AI Productivity and AI API Integration for Developers - Maju Bareng AI (Hacktiv8)",
+    year: "2026",
+    url: "https://students.hacktiv8.com/certificates/1c594a07-e871-49ff-9179-9312a3185c1e",
+  },
+  {
+    title: "HashiCorp Vault for the Absolute Beginner (with Labs)",
+    year: "2025",
+  },
+  {
+    title: "HashiCorp Certified: Vault Operations Professional",
+    year: "2025",
+  },
+  {
+    title: "Axway MFT SecureTransport - Administrator Basics",
+    year: "2025",
+  },
+  {
+    title: "Axway MFT SecureTransport - Flow Engineer Basics",
+    year: "2025",
+  },
+  {
+    title: "Axway MFT SecureTransport - APIs",
+    year: "2025",
+  },
+  {
+    title: "Database MySQL: Pemula sampai Mahir - Udemy",
+    year: "2023",
+  },
+  {
+    title: "The Complete Java Development Bootcamp - Udemy",
+    year: "2022",
+  },
 ];
 
 export const experiences: Experience[] = [
@@ -231,6 +265,7 @@ export const projects: Project[] = [
     technologies: ["Java", "Spring MVC", "REST API", "SQL Server"],
     impact:
       "Enabled consistent and centralized banking services across multiple channels.",
+    externalUrl: "https://epersonal.bankbba.co.id/index.html",
   },
 
   {
@@ -261,6 +296,7 @@ export const projects: Project[] = [
     technologies: ["Java", "Struts", "SQL Server", "REST API"],
     impact:
       "Supported corporate customers with secure digital banking transactions and reporting.",
+    externalUrl: "https://ibank.banksumselbabel.com/corporate/index.html",
   },
 
   {
@@ -271,6 +307,7 @@ export const projects: Project[] = [
     technologies: ["Java", "Struts", "SQL Server", "REST API"],
     impact:
       "Improved stability and reliability for corporate internet banking users.",
+    externalUrl: "https://www.nobuwwwbanking.com/ib/index.html",
   },
 
   {
@@ -281,6 +318,7 @@ export const projects: Project[] = [
     technologies: ["Java", "Struts", "REST API", "SQL Server"],
     impact:
       "Enabled merchant services, fund disbursement, and secure partner integrations for business users.",
+    externalUrl: "https://business.ovo.id/index.html",
   },
 ];
 export const contactInfo: ContactInfo[] = [
