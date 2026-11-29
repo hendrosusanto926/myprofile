@@ -63,10 +63,10 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://hendrosusanto.com"),
   icons: {
     icon: [
-      { url: "/icon-circle.png", type: "image/png" },
+      { url: "/icon.png", type: "image/png" },
     ],
-    shortcut: ["/icon-circle.png"],
-    apple: ["/apple-icon-circle.png"],
+    shortcut: ["/icon.png"],
+    apple: ["/apple-icon.png"],
   },
   alternates: {
     canonical: "https://hendrosusanto.com",
